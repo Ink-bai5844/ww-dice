@@ -1,0 +1,970 @@
+[
+  {
+    "name": "桂冠方块",
+    "kind": "die",
+    "effect": "选2/3/4/6加100分。有灵药点时连击前必掷该点",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=dice",
+    "tags": [
+      "legendary",
+      "elixir",
+      "score"
+    ],
+    "limit": 1
+  },
+  {
+    "name": "暗金方块",
+    "kind": "die",
+    "effect": "随机复制场上点数，连击后本回合停用",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=dice",
+    "tags": [
+      "legendary",
+      "pair",
+      "kind"
+    ],
+    "limit": 1
+  },
+  {
+    "name": "星痕方块",
+    "kind": "die",
+    "effect": "掷1可百搭，自动取最高分，每回合1次",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=dice",
+    "tags": [
+      "legendary",
+      "one",
+      "straight",
+      "kind",
+      "pair",
+      "wild"
+    ],
+    "limit": 1
+  },
+  {
+    "name": "熔浆方块",
+    "kind": "die",
+    "effect": "选取加75分和1能量，炽炎时改为共加200分",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=dice",
+    "tags": [
+      "legendary",
+      "heat",
+      "score"
+    ],
+    "limit": 1
+  },
+  {
+    "name": "纯金方块",
+    "kind": "die",
+    "effect": "单2得50分，选取另加50分×收益标记数",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=dice",
+    "tags": [
+      "legendary",
+      "mark",
+      "two",
+      "score"
+    ],
+    "limit": 1
+  },
+  {
+    "name": "翡翠方块·一",
+    "kind": "die",
+    "effect": "选1或5加50分，触发灵药且不耗其次数",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=dice",
+    "tags": [
+      "one",
+      "five",
+      "elixir"
+    ]
+  },
+  {
+    "name": "深空方块",
+    "kind": "die",
+    "effect": "所在组合不含1和5时加100分",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=dice",
+    "tags": [
+      "kind",
+      "pair",
+      "score"
+    ]
+  },
+  {
+    "name": "青金方块·一",
+    "kind": "die",
+    "effect": "选取加点数×10分，灵药点改乘20",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=dice",
+    "tags": [
+      "elixir",
+      "score"
+    ]
+  },
+  {
+    "name": "黑曜方块",
+    "kind": "die",
+    "effect": "带2颗有50%概率同点",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=dice",
+    "tags": [
+      "dual",
+      "kind",
+      "pair"
+    ]
+  },
+  {
+    "name": "铸铁方块·一",
+    "kind": "die",
+    "effect": "入对子、三对或同点加75分",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=dice",
+    "tags": [
+      "pair",
+      "kind"
+    ]
+  },
+  {
+    "name": "紫晶方块·一",
+    "kind": "die",
+    "effect": "带2颗有50%概率点数相邻",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=dice",
+    "tags": [
+      "dual",
+      "straight"
+    ]
+  },
+  {
+    "name": "瑰盐方块·一",
+    "kind": "die",
+    "effect": "单取或入顺子加75分",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=dice",
+    "tags": [
+      "one",
+      "five",
+      "straight"
+    ]
+  },
+  {
+    "name": "变彩方块·一",
+    "kind": "die",
+    "effect": "炽炎时选取回血量为点数×100",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=dice",
+    "tags": [
+      "heat",
+      "heal"
+    ]
+  },
+  {
+    "name": "玛瑙方块·一",
+    "kind": "die",
+    "effect": "炽炎时选取立即造成点数×25伤害",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=dice",
+    "tags": [
+      "heat",
+      "damage"
+    ]
+  },
+  {
+    "name": "灰岩方块·一",
+    "kind": "die",
+    "effect": "选取积攒2点灼热能量",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=dice",
+    "tags": [
+      "heat"
+    ]
+  },
+  {
+    "name": "钻石方块·一",
+    "kind": "die",
+    "effect": "收益标记≥2且仅投此骰，必出1或5",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=dice",
+    "tags": [
+      "mark",
+      "one",
+      "five",
+      "reroll",
+      "safety"
+    ]
+  },
+  {
+    "name": "黄玉方块·一",
+    "kind": "die",
+    "effect": "收益标记≥1时单2得50分",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=dice",
+    "tags": [
+      "mark",
+      "two"
+    ]
+  },
+  {
+    "name": "卵石方块·一",
+    "kind": "die",
+    "effect": "收益标记≥2时选取加100分",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=dice",
+    "tags": [
+      "mark",
+      "score"
+    ]
+  },
+  {
+    "name": "翡翠方块·二",
+    "kind": "die",
+    "effect": "选5加50分，触发灵药且不耗其次数",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=dice",
+    "tags": [
+      "five",
+      "elixir"
+    ]
+  },
+  {
+    "name": "靛青方块",
+    "kind": "die",
+    "effect": "本次含它且共选奇数颗，各组合基础分+10%",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=dice",
+    "tags": [
+      "odd_count",
+      "score"
+    ]
+  },
+  {
+    "name": "青金方块·二",
+    "kind": "die",
+    "effect": "选取加点数×6分，匹配灵药点改乘12",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=dice",
+    "tags": [
+      "elixir",
+      "score"
+    ]
+  },
+  {
+    "name": "乌木方块",
+    "kind": "die",
+    "effect": "本次含它且共选偶数颗，各组合基础分+10%",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=dice",
+    "tags": [
+      "even_count",
+      "pair",
+      "score"
+    ]
+  },
+  {
+    "name": "铸铁方块·二",
+    "kind": "die",
+    "effect": "入对子、三对或同点加50分",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=dice",
+    "tags": [
+      "pair",
+      "kind"
+    ]
+  },
+  {
+    "name": "紫晶方块·二",
+    "kind": "die",
+    "effect": "带2颗必出不同点数",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=dice",
+    "tags": [
+      "dual",
+      "straight"
+    ]
+  },
+  {
+    "name": "瑰盐方块·二",
+    "kind": "die",
+    "effect": "单取或入顺子加50分",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=dice",
+    "tags": [
+      "one",
+      "five",
+      "straight"
+    ]
+  },
+  {
+    "name": "变彩方块·二",
+    "kind": "die",
+    "effect": "炽炎时选取回血量为点数×75",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=dice",
+    "tags": [
+      "heat",
+      "heal"
+    ]
+  },
+  {
+    "name": "玛瑙方块·二",
+    "kind": "die",
+    "effect": "炽炎时选取立即造成点数×20伤害",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=dice",
+    "tags": [
+      "heat",
+      "damage"
+    ]
+  },
+  {
+    "name": "灰岩方块·二",
+    "kind": "die",
+    "effect": "选取积攒1点灼热能量",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=dice",
+    "tags": [
+      "heat"
+    ]
+  },
+  {
+    "name": "钻石方块·二",
+    "kind": "die",
+    "effect": "收益标记≥2且仅投此骰，必出奇数",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=dice",
+    "tags": [
+      "mark",
+      "odd",
+      "reroll"
+    ]
+  },
+  {
+    "name": "黄玉方块·二",
+    "kind": "die",
+    "effect": "收益标记≥1时可单取2，得0分",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=dice",
+    "tags": [
+      "mark",
+      "two"
+    ]
+  },
+  {
+    "name": "卵石方块·二",
+    "kind": "die",
+    "effect": "收益标记≥3时选取加100分",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=dice",
+    "tags": [
+      "mark",
+      "score"
+    ]
+  },
+  {
+    "name": "翠蓝方块",
+    "kind": "die",
+    "effect": "偏向奇数，较少出偶数",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=dice",
+    "tags": [
+      "odd",
+      "one",
+      "five"
+    ]
+  },
+  {
+    "name": "浅绿方块",
+    "kind": "die",
+    "effect": "偏向偶数，较少出奇数",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=dice",
+    "tags": [
+      "even"
+    ]
+  },
+  {
+    "name": "深黄方块",
+    "kind": "die",
+    "effect": "重投保留前次点数，每回合1次",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=dice",
+    "tags": [
+      "reroll"
+    ]
+  },
+  {
+    "name": "橙红方块",
+    "kind": "die",
+    "effect": "重投必换点数",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=dice",
+    "tags": [
+      "reroll"
+    ]
+  },
+  {
+    "name": "烟色方块",
+    "kind": "die",
+    "effect": "带2颗点数之和恒为7",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=dice",
+    "tags": [
+      "dual",
+      "straight"
+    ]
+  },
+  {
+    "name": "暗绿方块",
+    "kind": "die",
+    "effect": "更容易出1或5",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=dice",
+    "tags": [
+      "one",
+      "five",
+      "safety"
+    ]
+  },
+  {
+    "name": "铅灰方块",
+    "kind": "die",
+    "effect": "本次仅凑对子、三对或同点时选它回血100",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=dice",
+    "tags": [
+      "pair",
+      "kind",
+      "heal"
+    ]
+  },
+  {
+    "name": "深紫方块",
+    "kind": "die",
+    "effect": "选它且本次点数互异时回血100",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=dice",
+    "tags": [
+      "straight",
+      "heal"
+    ]
+  },
+  {
+    "name": "苍白方块",
+    "kind": "die",
+    "effect": "各面等概率",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=dice",
+    "tags": [
+      "plain"
+    ]
+  },
+  {
+    "name": "命运徽记",
+    "kind": "emblem",
+    "effect": "沿用基础规则",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=badges",
+    "tags": [
+      "plain"
+    ]
+  },
+  {
+    "name": "深岩徽记",
+    "kind": "emblem",
+    "effect": "单1/5分别加50/25分。2级起四颗及以上的组合基础分+20%，3级每次连击加450分",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=badges",
+    "tags": [
+      "one",
+      "five",
+      "combo",
+      "large"
+    ]
+  },
+  {
+    "name": "灵药徽记",
+    "kind": "emblem",
+    "effect": "每回合从2/3/4/6抽灵药点，可单取0分。1/2/3级每颗造成75/100/100伤害，回合上限3/3/4次",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=badges",
+    "tags": [
+      "elixir",
+      "damage",
+      "safety"
+    ]
+  },
+  {
+    "name": "聚响徽记",
+    "kind": "emblem",
+    "effect": "开放对子，关闭同点和三对。2级起同取至少两对时对子基础分+10%，3级纯对子另加50分",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=badges",
+    "tags": [
+      "pair",
+      "combo"
+    ]
+  },
+  {
+    "name": "共舞徽记",
+    "kind": "emblem",
+    "effect": "顺子三颗起，同点和三对失效。2级起顺子基础分+20%，3级同取至少五颗另造成该次组合分20%的伤害，每回合1次",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=badges",
+    "tags": [
+      "straight",
+      "large",
+      "damage"
+    ]
+  },
+  {
+    "name": "热焰徽记",
+    "kind": "emblem",
+    "effect": "己投1次或敌投2次积1能量，空掷减半。1/2/3级攒满8/8/7点进入炽炎，每投加点数和×15/20/20分，3级炽炎得分再+20%。炽炎遇结算或空掷清空退出",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=badges",
+    "tags": [
+      "heat",
+      "reroll"
+    ]
+  },
+  {
+    "name": "不夜徽记",
+    "kind": "emblem",
+    "effect": "依次做4个任务。1级/2级起依次为下回合加150/180分，伤敌300/360，回血650/780并让首投的2可单取且每颗得100/120分，最后扩至每投。3级结算每枚收益标记再伤敌50",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=badges",
+    "tags": [
+      "mark",
+      "two",
+      "damage",
+      "heal"
+    ]
+  },
+  {
+    "name": "静滞外壳",
+    "kind": "curio",
+    "effect": "炽炎重投每次加75分",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=items",
+    "tags": [
+      "heat",
+      "reroll"
+    ]
+  },
+  {
+    "name": "流光暂星",
+    "kind": "curio",
+    "effect": "回合内第2次灵药触发加150分",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=items",
+    "tags": [
+      "elixir"
+    ]
+  },
+  {
+    "name": "珠光贝母",
+    "kind": "curio",
+    "effect": "取至少四颗的顺子加150分，每回合1次",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=items",
+    "tags": [
+      "straight",
+      "large"
+    ]
+  },
+  {
+    "name": "偏斜裂隙",
+    "kind": "curio",
+    "effect": "同取至少两对加150分，每回合1次",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=items",
+    "tags": [
+      "pair",
+      "large"
+    ]
+  },
+  {
+    "name": "燃灭引灯",
+    "kind": "curio",
+    "effect": "每激活收益标记伤敌150",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=items",
+    "tags": [
+      "mark",
+      "damage"
+    ]
+  },
+  {
+    "name": "板状珊瑚",
+    "kind": "curio",
+    "effect": "配命运徽记开局多1颗苍白方块",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=items",
+    "tags": [
+      "plain",
+      "extra",
+      "unconfirmed"
+    ]
+  },
+  {
+    "name": "噩梦凝质",
+    "kind": "curio",
+    "effect": "总骰数>6，相邻两次选取的组合类型无交集则当次得分+15%，可叠加。有交集或空掷重置，所有单骰算一类",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=items",
+    "tags": [
+      "extra",
+      "variety",
+      "unconfirmed"
+    ]
+  },
+  {
+    "name": "蚀刻圆盘",
+    "kind": "curio",
+    "effect": "总骰数>6，连续3次选取各自与前一次的组合类型无交集，伤敌250后重计。所有单骰算一类",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=items",
+    "tags": [
+      "extra",
+      "variety",
+      "damage",
+      "unconfirmed"
+    ]
+  },
+  {
+    "name": "采样瓶",
+    "kind": "curio",
+    "effect": "纯苍白配装，每增减2500生命伤敌500",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=items",
+    "tags": [
+      "plain",
+      "damage",
+      "unconfirmed"
+    ]
+  },
+  {
+    "name": "烁金晶体",
+    "kind": "curio",
+    "effect": "纯苍白配装，生命上限+30%，每投扣当前生命20%，至少留1",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=items",
+    "tags": [
+      "plain",
+      "hp",
+      "unconfirmed"
+    ]
+  },
+  {
+    "name": "库洛洛模型",
+    "kind": "curio",
+    "effect": "纯苍白配装，本次不取1或5则回复本回合最近损血的120%，每笔限1次",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=items",
+    "tags": [
+      "plain",
+      "heal",
+      "unconfirmed"
+    ]
+  },
+  {
+    "name": "机兵模型",
+    "kind": "curio",
+    "effect": "单1基础分+25",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=items",
+    "tags": [
+      "one"
+    ]
+  },
+  {
+    "name": "仿制长剑",
+    "kind": "curio",
+    "effect": "单5基础分+25",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=items",
+    "tags": [
+      "five"
+    ]
+  },
+  {
+    "name": "单车模型",
+    "kind": "curio",
+    "effect": "顺子基础分+10%",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=items",
+    "tags": [
+      "straight"
+    ]
+  },
+  {
+    "name": "旧闹钟",
+    "kind": "curio",
+    "effect": "对子、三对及同点基础分+10%",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=items",
+    "tags": [
+      "kind",
+      "pair"
+    ]
+  },
+  {
+    "name": "黄铜钥匙",
+    "kind": "curio",
+    "effect": "同取≥4颗加100分，每回合1次",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=items",
+    "tags": [
+      "large"
+    ]
+  },
+  {
+    "name": "赤红钥匙",
+    "kind": "curio",
+    "effect": "同取≤2颗加100分，每回合1次",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=items",
+    "tags": [
+      "small",
+      "one",
+      "five",
+      "pair"
+    ]
+  },
+  {
+    "name": "萃能晶体",
+    "kind": "curio",
+    "effect": "本回合取过奇数和偶数，结算加100分",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=items",
+    "tags": [
+      "mixed",
+      "straight"
+    ]
+  },
+  {
+    "name": "棱镜碎片",
+    "kind": "curio",
+    "effect": "本回合只取奇数，结算加120分",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=items",
+    "tags": [
+      "odd",
+      "one",
+      "five"
+    ]
+  },
+  {
+    "name": "晶体阵列",
+    "kind": "curio",
+    "effect": "本回合只取偶数，结算加200分",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=items",
+    "tags": [
+      "even"
+    ]
+  },
+  {
+    "name": "便携燃料",
+    "kind": "curio",
+    "effect": "每回合首个同点加120分",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=items",
+    "tags": [
+      "kind"
+    ]
+  },
+  {
+    "name": "不稳节律",
+    "kind": "curio",
+    "effect": "本回合第3次选取伤敌100",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=items",
+    "tags": [
+      "reroll",
+      "damage"
+    ]
+  },
+  {
+    "name": "激励之手",
+    "kind": "curio",
+    "effect": "本次仅取两颗单骰，基础分+30%",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=items",
+    "tags": [
+      "one",
+      "five",
+      "small"
+    ]
+  },
+  {
+    "name": "澈电晶体",
+    "kind": "curio",
+    "effect": "同取刚好3颗加100分",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=items",
+    "tags": [
+      "kind",
+      "straight"
+    ]
+  },
+  {
+    "name": "含虫琥珀",
+    "kind": "curio",
+    "effect": "结算剩3颗未取时加150分",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=items",
+    "tags": [
+      "bank"
+    ]
+  },
+  {
+    "name": "未成熟的炸药苞",
+    "kind": "curio",
+    "effect": "每取1颗加10分",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=items",
+    "tags": [
+      "score"
+    ]
+  },
+  {
+    "name": "便携炊具",
+    "kind": "curio",
+    "effect": "我方血量比例低于对手当前阶段时，得分+10%",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=items",
+    "tags": [
+      "score"
+    ]
+  },
+  {
+    "name": "多功能刀具",
+    "kind": "curio",
+    "effect": "敌当前阶段血量不足30%时，每回合首取加150分",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=items",
+    "tags": [
+      "opening",
+      "score"
+    ]
+  },
+  {
+    "name": "噩梦泳圈",
+    "kind": "curio",
+    "effect": "空掷仍保留15%分数",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=items",
+    "tags": [
+      "safety",
+      "reroll"
+    ]
+  },
+  {
+    "name": "收录仪",
+    "kind": "curio",
+    "effect": "空掷后下回合首取基础分+30%",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=items",
+    "tags": [
+      "safety",
+      "opening"
+    ]
+  },
+  {
+    "name": "愚人之船",
+    "kind": "curio",
+    "effect": "仅剩1颗时投掷加450分，每场限1次",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=items",
+    "tags": [
+      "reroll"
+    ]
+  },
+  {
+    "name": "虹色糖果",
+    "kind": "curio",
+    "effect": "每投加30分",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=items",
+    "tags": [
+      "reroll"
+    ]
+  },
+  {
+    "name": "移动电话",
+    "kind": "curio",
+    "effect": "每次连击加100分",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=items",
+    "tags": [
+      "combo"
+    ]
+  },
+  {
+    "name": "随身听",
+    "kind": "curio",
+    "effect": "连击加当前分数的10%，每回合1次",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=items",
+    "tags": [
+      "combo"
+    ]
+  },
+  {
+    "name": "口袋相机",
+    "kind": "curio",
+    "effect": "连击后本回合后续组合基础分+10%",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=items",
+    "tags": [
+      "combo"
+    ]
+  },
+  {
+    "name": "自律机兵",
+    "kind": "curio",
+    "effect": "结算不足900分再加150分",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=items",
+    "tags": [
+      "bank",
+      "safety"
+    ]
+  },
+  {
+    "name": "烹饪声骸",
+    "kind": "curio",
+    "effect": "结算超过1200分再加10%",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=items",
+    "tags": [
+      "bank",
+      "combo"
+    ]
+  },
+  {
+    "name": "气泡陷阱",
+    "kind": "curio",
+    "effect": "开局前2回合得分+10%",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=items",
+    "tags": [
+      "opening",
+      "score"
+    ]
+  },
+  {
+    "name": "摹造星声",
+    "kind": "curio",
+    "effect": "生命值+400",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=items",
+    "tags": [
+      "hp",
+      "safety"
+    ]
+  },
+  {
+    "name": "微缩世界",
+    "kind": "curio",
+    "effect": "全程得分+5%",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=items",
+    "tags": [
+      "score"
+    ]
+  },
+  {
+    "name": "巨角猎号",
+    "kind": "curio",
+    "effect": "每回合起手加50分",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=items",
+    "tags": [
+      "opening",
+      "score"
+    ]
+  },
+  {
+    "name": "超速罚单",
+    "kind": "curio",
+    "effect": "每成功选1颗伤敌20",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=items",
+    "tags": [
+      "damage",
+      "unconfirmed"
+    ]
+  },
+  {
+    "name": "沉梦安瓿",
+    "kind": "curio",
+    "effect": "每取1组对子或同点回血100",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=items",
+    "tags": [
+      "pair",
+      "kind",
+      "heal",
+      "unconfirmed"
+    ]
+  },
+  {
+    "name": "深紫胞囊",
+    "kind": "curio",
+    "effect": "每次灵药触发使灵药伤害永久+2",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=items",
+    "tags": [
+      "elixir",
+      "damage",
+      "unconfirmed"
+    ]
+  },
+  {
+    "name": "赝作星声",
+    "kind": "curio",
+    "effect": "每回合首取每颗伤敌75",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=items",
+    "tags": [
+      "opening",
+      "large",
+      "damage",
+      "unconfirmed"
+    ]
+  },
+  {
+    "name": "深洋渔获",
+    "kind": "curio",
+    "effect": "炽炎结束伤敌100",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=items",
+    "tags": [
+      "heat",
+      "damage",
+      "unconfirmed"
+    ]
+  },
+  {
+    "name": "噩梦裂隙",
+    "kind": "curio",
+    "effect": "开局前2回合承伤-20%",
+    "source": "https://nod.wiki/zh-cn/wuthering-waves/wiki/dice?tab=items",
+    "tags": [
+      "opening",
+      "safety",
+      "unconfirmed"
+    ]
+  }
+]

@@ -1,0 +1,36 @@
+.build/
+.buildenv/
+dist/
+runs/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+.env
+.env.*
+*.log
+*.key
+*.pem
+*.pfx
+.idea/
+.vscode/
+Thumbs.db
+
+# Keep local captures and session records private. Only publish reviewed
+# rule fixtures used by the OCR tests and the standalone strategy notes.
+/evidence/*
+!/evidence/rules/
+/evidence/rules/*
+!/evidence/rules/abundance-ix.jpg
+!/evidence/rules/burn.jpg
+!/evidence/rules/detail.jpg
+!/evidence/rules/keyinfo.jpg
+!/evidence/rules/modelinfo.jpg
+!/evidence/rules/orange.jpg
+!/evidence/rules/purple.jpg
+!/evidence/rules/seventh.jpg
+!/evidence/rules/guides.md
+!/evidence/all-effects/
+/evidence/all-effects/*
+!/evidence/all-effects/strategies.md

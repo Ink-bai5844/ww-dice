@@ -1,0 +1,415 @@
+[
+  {
+    "name": "丰饶·I",
+    "side": "both",
+    "effect": "双方每回合首次选出对子、三对或四至六同点时加200分。",
+    "tags": [
+      "pair",
+      "kind"
+    ],
+    "source": "https://nod.wiki/en/wuthering-waves/wiki/dice?tab=weather"
+  },
+  {
+    "name": "丰饶·II",
+    "side": "both",
+    "effect": "首次选出顺子加200分，每回合一次。",
+    "tags": [
+      "straight"
+    ],
+    "source": "https://nod.wiki/en/wuthering-waves/wiki/dice?tab=weather"
+  },
+  {
+    "name": "丰饶·III",
+    "side": "both",
+    "effect": "结算分低于300时另加300分。",
+    "tags": [
+      "bank",
+      "small"
+    ],
+    "source": "https://nod.wiki/en/wuthering-waves/wiki/dice?tab=weather"
+  },
+  {
+    "name": "丰饶·IV",
+    "side": "both",
+    "effect": "只剩一颗时，2或6也可零分单取。",
+    "tags": [
+      "combo",
+      "reroll"
+    ],
+    "source": "https://nod.wiki/en/wuthering-waves/wiki/dice?tab=weather"
+  },
+  {
+    "name": "丰饶·V",
+    "side": "both",
+    "effect": "开局双方各得一颗苍白方块。",
+    "tags": [
+      "extra",
+      "large"
+    ],
+    "source": "evidence/rules/detail.jpg"
+  },
+  {
+    "name": "丰饶·VI",
+    "side": "both",
+    "effect": "本回合选取达到三次，结算再回复得分的30%。",
+    "tags": [
+      "reroll",
+      "small"
+    ],
+    "source": "https://nod.wiki/en/wuthering-waves/wiki/dice?tab=weather"
+  },
+  {
+    "name": "丰饶·VII",
+    "side": "both",
+    "effect": "只投一颗且用它触发连击时，本回合加一颗苍白方块，最多八颗。",
+    "tags": [
+      "combo",
+      "reroll",
+      "extra"
+    ],
+    "source": "https://nod.wiki/en/wuthering-waves/wiki/dice?tab=weather"
+  },
+  {
+    "name": "丰饶·VIII",
+    "side": "both",
+    "effect": "一方受伤，另一方也损失200生命，反伤不递归。",
+    "tags": [
+      "heal",
+      "hp"
+    ],
+    "source": "https://nod.wiki/en/wuthering-waves/wiki/dice?tab=weather"
+  },
+  {
+    "name": "丰饶·IX",
+    "side": "both",
+    "effect": "每回合首投把一颗非1且非5的骰子转为5。",
+    "tags": [
+      "five",
+      "odd"
+    ],
+    "source": "evidence/rules/abundance-ix.jpg"
+  },
+  {
+    "name": "丰饶·X",
+    "side": "both",
+    "effect": "双方每回合首次选出对子、三对、四同点、五同点或六同点时额外加100分。第二生命阶段保留首项效果，并在连击后使本回合得分提高15%。",
+    "tags": [
+      "pair",
+      "kind",
+      "combo"
+    ],
+    "source": "https://nod.wiki/en/wuthering-waves/wiki/dice?tab=weather"
+  },
+  {
+    "name": "丰饶·XII",
+    "side": "both",
+    "effect": "前两回合得分降低30%。第二阶段起连击回血500，第三阶段每回合第4投另加300分。",
+    "tags": [
+      "combo",
+      "reroll"
+    ],
+    "source": "https://nod.wiki/en/wuthering-waves/wiki/dice?tab=weather"
+  },
+  {
+    "name": "焚燃·I",
+    "side": "both",
+    "effect": "空掷时自己额外受500伤害。",
+    "tags": [
+      "safety",
+      "hp",
+      "heal"
+    ],
+    "source": "evidence/rules/burn.jpg"
+  },
+  {
+    "name": "焚燃·III",
+    "side": "both",
+    "effect": "每次重投有30%概率使累计回合分减半。",
+    "tags": [
+      "bank"
+    ],
+    "source": "https://nod.wiki/en/wuthering-waves/wiki/dice?tab=weather"
+  },
+  {
+    "name": "焚燃·V",
+    "side": "self",
+    "effect": "选择结算时若分数不足500则清零。",
+    "tags": [
+      "large",
+      "kind",
+      "combo"
+    ],
+    "source": "https://nod.wiki/en/wuthering-waves/wiki/dice?tab=weather"
+  },
+  {
+    "name": "焚燃·VI",
+    "side": "both",
+    "effect": "每次完成一次选取，自身受200伤害。",
+    "tags": [
+      "large",
+      "heal"
+    ],
+    "source": "https://nod.wiki/en/wuthering-waves/wiki/dice?tab=weather"
+  },
+  {
+    "name": "焚燃·VIII",
+    "side": "both",
+    "effect": "一次只拿一颗时自己损失300生命。",
+    "tags": [
+      "large",
+      "pair",
+      "heal"
+    ],
+    "source": "https://nod.wiki/en/wuthering-waves/wiki/dice?tab=weather"
+  },
+  {
+    "name": "律令·I",
+    "side": "self",
+    "effect": "四回合后判负。",
+    "tags": [
+      "opening",
+      "damage"
+    ],
+    "source": "https://nod.wiki/en/wuthering-waves/wiki/dice?tab=weather"
+  },
+  {
+    "name": "律令·III",
+    "side": "both",
+    "effect": "每次最多同时选择四颗。",
+    "tags": [
+      "small",
+      "pair"
+    ],
+    "source": "https://nod.wiki/en/wuthering-waves/wiki/dice?tab=weather"
+  },
+  {
+    "name": "律令·IV",
+    "side": "enemy",
+    "effect": "对方前三回合被击败时恢复当前阶段一半生命。",
+    "tags": [
+      "hp",
+      "heal"
+    ],
+    "source": "https://nod.wiki/en/wuthering-waves/wiki/dice?tab=weather"
+  },
+  {
+    "name": "律令·VI",
+    "side": "both",
+    "effect": "每次完成选取，按所选点数之和的15倍回复生命。",
+    "tags": [
+      "large",
+      "straight"
+    ],
+    "source": "https://nod.wiki/en/wuthering-waves/wiki/dice?tab=weather"
+  },
+  {
+    "name": "律令·VII",
+    "side": "enemy",
+    "effect": "对手每次承伤上限为当前阶段最大生命的25%。",
+    "tags": [
+      "damage",
+      "bank"
+    ],
+    "source": "https://nod.wiki/en/wuthering-waves/wiki/dice?tab=weather"
+  },
+  {
+    "name": "律令·IX",
+    "side": "enemy",
+    "effect": "我方回血会让对方等量回血。",
+    "tags": [
+      "damage"
+    ],
+    "source": "https://nod.wiki/en/wuthering-waves/wiki/dice?tab=weather"
+  },
+  {
+    "name": "律令·XI",
+    "side": "both",
+    "effect": "奇数回合得分降低15%。第二阶段起一方受伤还会对另一方造成100点非递归反伤。",
+    "tags": [
+      "hp",
+      "heal"
+    ],
+    "source": "https://nod.wiki/en/wuthering-waves/wiki/dice?tab=weather"
+  },
+  {
+    "name": "衡平·I",
+    "side": "both",
+    "effect": "单颗基础分翻倍，其他组合基础分减半。",
+    "tags": [
+      "one",
+      "five"
+    ],
+    "source": "https://nod.wiki/en/wuthering-waves/wiki/dice?tab=weather"
+  },
+  {
+    "name": "衡平·II",
+    "side": "both",
+    "effect": "己方回合结束扣除生命上限的10%。",
+    "tags": [
+      "opening",
+      "heal"
+    ],
+    "source": "https://nod.wiki/en/wuthering-waves/wiki/dice?tab=weather"
+  },
+  {
+    "name": "衡平·III",
+    "side": "both",
+    "effect": "从第5回合起得分提高30%。",
+    "tags": [
+      "hp",
+      "heal"
+    ],
+    "source": "https://nod.wiki/en/wuthering-waves/wiki/dice?tab=weather"
+  },
+  {
+    "name": "衡平·IV",
+    "side": "both",
+    "effect": "开局随机重新分配双方非传说方块。",
+    "tags": [
+      "legendary"
+    ],
+    "source": "https://nod.wiki/en/wuthering-waves/wiki/dice?tab=weather"
+  },
+  {
+    "name": "衡平·V",
+    "side": "both",
+    "effect": "治疗改为等量对敌伤害。",
+    "tags": [
+      "heal"
+    ],
+    "source": "https://nod.wiki/en/wuthering-waves/wiki/dice?tab=weather"
+  },
+  {
+    "name": "衡平·VI",
+    "side": "both",
+    "effect": "投出的5全部换为6。",
+    "tags": [
+      "kind",
+      "pair"
+    ],
+    "source": "https://nod.wiki/en/wuthering-waves/wiki/dice?tab=weather"
+  },
+  {
+    "name": "衡平·VII",
+    "side": "self",
+    "effect": "结算前没有连击，得分降低40%。触发连击可额外获得当时分数的20%。",
+    "tags": [
+      "combo"
+    ],
+    "source": "https://nod.wiki/en/wuthering-waves/wiki/dice?tab=weather"
+  },
+  {
+    "name": "衡平·VIII",
+    "side": "self",
+    "effect": "奇数回合空掷自伤500，偶数回合空掷可重投一次，均每回合限一次。",
+    "tags": [
+      "safety",
+      "hp"
+    ],
+    "source": "https://nod.wiki/en/wuthering-waves/wiki/dice?tab=weather"
+  },
+  {
+    "name": "衡平·IX",
+    "side": "both",
+    "effect": "开局双方随机互换一颗非传说方块。",
+    "tags": [
+      "legendary"
+    ],
+    "source": "https://nod.wiki/en/wuthering-waves/wiki/dice?tab=weather"
+  },
+  {
+    "name": "衡平·X",
+    "side": "both",
+    "effect": "含1或5的组合基础分少20%。第二阶段结算时，本回合取过的每种不同点数另加75分。",
+    "tags": [
+      "straight"
+    ],
+    "source": "https://nod.wiki/en/wuthering-waves/wiki/dice?tab=weather"
+  },
+  {
+    "name": "衡平·XII",
+    "side": "both",
+    "effect": "对子、三对及四到六同点自伤100。第二阶段含偶数的组合基础分另提高10%。",
+    "tags": [
+      "straight",
+      "even"
+    ],
+    "source": "https://nod.wiki/en/wuthering-waves/wiki/dice?tab=weather"
+  },
+  {
+    "name": "衡平·XIV",
+    "side": "both",
+    "effect": "连击回血300。第二阶段每回合结束双方还会回复5%生命。",
+    "tags": [
+      "combo"
+    ],
+    "source": "https://nod.wiki/en/wuthering-waves/wiki/dice?tab=weather"
+  },
+  {
+    "name": "倾覆·I",
+    "side": "both",
+    "effect": "必须同时选至少两颗，只有一颗可选算空掷。",
+    "tags": [
+      "large",
+      "pair"
+    ],
+    "source": "https://nod.wiki/en/wuthering-waves/wiki/dice?tab=weather"
+  },
+  {
+    "name": "倾覆·II",
+    "side": "enemy",
+    "effect": "本回合触发连击前无法击败对方，最低只降至1血。",
+    "tags": [
+      "combo"
+    ],
+    "source": "https://nod.wiki/en/wuthering-waves/wiki/dice?tab=weather"
+  },
+  {
+    "name": "倾覆·III",
+    "side": "self",
+    "effect": "我方血量低于20%即败。",
+    "tags": [
+      "heal",
+      "hp"
+    ],
+    "source": "https://nod.wiki/en/wuthering-waves/wiki/dice?tab=weather"
+  },
+  {
+    "name": "倾覆·IV",
+    "side": "enemy",
+    "effect": "对方无视我方徽记和收藏品效果。",
+    "tags": [
+      "legendary"
+    ],
+    "source": "https://nod.wiki/en/wuthering-waves/wiki/dice?tab=weather"
+  },
+  {
+    "name": "倾覆·V",
+    "side": "self",
+    "effect": "我方回合前随机标记一颗非传说方块，含它的组合基础分下降70%。",
+    "tags": [
+      "legendary"
+    ],
+    "source": "https://nod.wiki/en/wuthering-waves/wiki/dice?tab=weather"
+  },
+  {
+    "name": "倾覆·VI",
+    "side": "both",
+    "effect": "每投出一个1，自身受150伤害。",
+    "tags": [
+      "heal",
+      "even"
+    ],
+    "source": "https://nod.wiki/en/wuthering-waves/wiki/dice?tab=weather"
+  },
+  {
+    "name": "倾覆·VII",
+    "side": "both",
+    "effect": "一次选偶数颗时自伤444。",
+    "tags": [
+      "odd_count",
+      "straight"
+    ],
+    "source": "https://nod.wiki/en/wuthering-waves/wiki/dice?tab=weather"
+  }
+]
